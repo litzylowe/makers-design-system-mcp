@@ -1,0 +1,18 @@
+{
+  "name": "makers-design-system-mcp",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Read-only MCP server that answers questions about the Makers design system.",
+  "bin": { "makers-mcp": "src/server.mjs" },
+  "scripts": {
+    "sync": "node scripts/sync.mjs",
+    "start": "node src/server.mjs",
+    "test": "node --test test/*.test.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "zod": "^4.0.0"
+  },
+  "engines": { "node": ">=20" }
+}
